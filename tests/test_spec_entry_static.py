@@ -155,12 +155,14 @@ class SpecEntryStaticTests(unittest.TestCase):
         entry = text(ENTRY / "SKILL.md")
         report = entry.split("## A7 报告并停止\n", 1)[1].split("## 用完回看", 1)[0]
         self.assert_concepts(report, {
-            "exact name shape": r"`#<Issue 编号> <Issue 标题>`",
+            "exact name shape": r"`#<Issue 编号> <显示标题>`",
+            "SPEC prefix removed from a reused title":
+                r"`SPEC：常用长会话快速切换与后台同步`.*`#11 常用长会话快速切换与后台同步`",
             "single SPEC, top SPEC when split": r"单 SPEC 用它本身；.*总 SPEC",
-            "real number and read-back title": r"真实编号.*标题原文",
+            "real number and read-back title": r"真实编号.*占位符括号.*`#<19>`、`#\{19\}` 都是错的.*正确是 `#19`.*回读到的 Issue 标题",
             "harness capability, not file editing": r"`set_session_name`.*不要手改会话文件",
             "missing capability is reported, not claimed":
-                r"没有改名接口或调用失败时.*`/name #<编号> <标题>`.*未改名",
+                r"没有改名接口或调用失败时.*`/name #<编号> <显示标题>`.*未改名",
             "blocked run keeps the old name": r"阻塞.*保持原名，不改名",
         })
         self.assertNotRegex(report, r"[A-Za-z]:[/\\](?:Users|WILL)[/\\]")

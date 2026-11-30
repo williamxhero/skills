@@ -26,7 +26,7 @@
 
 公开源码仓库：**[williamxhero/skills](https://github.com/williamxhero/skills)**。已审查的三入口候选及先前证据已合入并推送 main `9ef92ba34a6e447ac27c5832424dd208dd0ea42e`，当时本地／tracking／实际远端一致，七个旧任务分支／工作树经归属及祖先核验安全清理。本次五文档候选检查点基于该已交付源码，位于最终文档独立复核／交付门禁之前；既有主干交付不等于 SPEC #1 完整验收。
 
-- `to-spec-to-done/`：A1–A7 调查、每次强制自动推荐 grilling、按判断应用 `codebase-design`，由原版 to-spec 发布／回读后停止，并把会话名改成 `#<Issue 编号> <标题>`。新 SPEC 指定实施包装入口主持后续获准交付；随目录交付唯一公共规则。
+- `to-spec-to-done/`：A1–A7 调查、每次强制自动推荐 grilling、按判断应用 `codebase-design`，由原版 to-spec 发布／回读后停止，并把会话名改成 `#<Issue 编号> <显示标题>`（去掉标题开头的 `SPEC：` 或 `SPEC:`，不改 Issue 标题）。新 SPEC 指定实施包装入口主持后续获准交付；随目录交付唯一公共规则。
 - `implement-spec-to-done/`：B1–B12 唯一当前 SPEC、隔离实施／集成，按变更选择证据（源码核对、文本推演、适用代码 TDD）；保留稳定后简化／条件经验捕获、独立审查与完整交付门禁。
 - `improve-codebase-architecture-to-done/`：C1–C7 有范围证据调查，按需要交付文字或验证过的图，单候选或 no-change／blocked，复用前两入口。
 
